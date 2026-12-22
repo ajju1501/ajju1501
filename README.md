@@ -12,6 +12,10 @@
 
 ## Featured projects
 
+### [Cortex AI](https://cortexaiminds.com) · Android app, in beta
+
+Cortex AI is a private AI assistant that runs open-weight language models directly on your phone, so your chats stay on the device and it works offline once a model is downloaded. You can also ask questions about your own PDFs, dictate by voice, and connect tools through MCP. I vibe coded it with Claude agents, using Kotlin, Jetpack Compose and llama.cpp.
+
 ### AI agents and LLMs
 
 | Project | What it does | Built with |
