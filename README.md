@@ -8,13 +8,17 @@
 
 - **Risk-based authentication:** I develop traditional ML models for adaptive authentication, where the login checks depend on how risky a sign-in looks.
 - **OAuth system design:** I work on the design of OAuth-based login and authorization systems.
-- **AI agents and RAG:** I build agents, MCP servers and full-stack AI apps in my own projects.
+- **AI agents and orchestration:** I build multi-agent systems, MCP servers, RAG and full-stack AI apps in my own projects.
 
 ## Featured projects
 
 ### [Cortex AI](https://cortexaiminds.com) · Android app, in beta
 
 Cortex AI is a private AI assistant that runs open-weight language models directly on your phone, so your chats stay on the device and it works offline once a model is downloaded. You can also ask questions about your own PDFs, dictate by voice, and connect tools through MCP. I vibe coded it with Claude agents, using Kotlin, Jetpack Compose and llama.cpp.
+
+### [Agent Orchestrator](https://github.com/ajju1501/agent-orchestrator) · multi-agent research system
+
+Agent Orchestrator runs a team of Claude Code agents that research 14 domains, from healthcare to fintech, to find market gaps. Plain Python code stays in control: it schedules the agents, enforces their limits and drops any finding whose quote isn't on the source page. A separate checker agent then tries to disprove each gap that has enough evidence. Built with Python, SQLite and Pinecone.
 
 ### AI agents and LLMs
 
